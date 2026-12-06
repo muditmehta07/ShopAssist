@@ -1,8 +1,6 @@
 <div align="center">
   <h1>ShopAssist</h1>
 
-  <sub>Formerly known as SmartAssist.<sub>
-  
   <p>
     ShopAssist is an 
     <a href="https://en.wikipedia.org/wiki/Automated_convenience_store">
@@ -53,8 +51,8 @@
 
 ## Installation
 
-- **Linux** or **macOS** (via Docker or Podman)
-- `xhost` installed (optional, for GUI forwarding)
+- **WSL2/Linux/OSX** (Requires Docker)
+- `xhost` installed (for GUI forwarding)
 
 1. **Clone the repo:**
    ```bash
@@ -62,27 +60,16 @@
    cd ShopAssist
    ```
 
-2. **Allow Docker/Podman to access X server:**
+2. **Allow Docker to access X server:**
    ```bash
    xhost +local:docker
    ```
-   or
-   ```bash
-   xhost +local:podman
-   ```
 
 4. **Launch:**
-
-   **Using Docker:**
    ```bash
    sudo docker compose -f docker-compose.yml up --build
    ```
-
-   **Using Podman:**
-   ```bash
-   podman-compose -f compose.yaml up --build
-   ```
-5. **Open dashboard at** http://localhost:5173
+6. **Open dashboard at** http://localhost:5173
    
 ## Contributing
 
